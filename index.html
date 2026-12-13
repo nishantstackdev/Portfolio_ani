@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anirudh Sharma | Developer Portfolio</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        background: #0b1020;
+        color: #fff;
+        line-height: 1.6;
+      }
+
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 8%;
+        background: #11182b;
+        position: sticky;
+        top: 0;
+      }
+
+      .logo {
+        color: #55d6ff;
+        font-size: 23px;
+        font-weight: bold;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        margin-left: 22px;
+      }
+
+      nav a:hover {
+        color: #55d6ff;
+      }
+
+      section {
+        padding: 80px 10%;
+      }
+
+      .hero {
+        min-height: 85vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .hero h1 {
+        font-size: clamp(38px, 7vw, 65px);
+        margin: 12px 0;
+      }
+
+      .hero h1 span {
+        color: #55d6ff;
+      }
+
+      .hero p {
+        color: #b7c3d8;
+        max-width: 650px;
+        font-size: 18px;
+      }
+
+      .tag {
+        color: #55d6ff;
+        letter-spacing: 3px;
+      }
+
+      .btn {
+        display: inline-block;
+        background: #55d6ff;
+        color: #08111e;
+        padding: 12px 24px;
+        margin-top: 25px;
+        text-decoration: none;
+        border-radius: 6px;
+        font-weight: bold;
+      }
+
+      h2 {
+        font-size: 32px;
+        margin-bottom: 25px;
+        color: #55d6ff;
+      }
+
+      .card-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 20px;
+      }
+
+      .card {
+        background: #151f35;
+        padding: 25px;
+        border: 1px solid #283650;
+        border-radius: 12px;
+      }
+
+      .card h3 {
+        color: #55d6ff;
+        margin-bottom: 10px;
+      }
+
+      .card p,
+      .about-text {
+        color: #b7c3d8;
+      }
+
+      .skills {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .skills span {
+        background: #172d45;
+        color: #55d6ff;
+        padding: 10px 20px;
+        border-radius: 6px;
+      }
+
+      .contact p {
+        margin-bottom: 12px;
+        color: #b7c3d8;
+      }
+
+      footer {
+        text-align: center;
+        padding: 25px;
+        background: #11182b;
+        color: #aab8cc;
+      }
+
+      @media (max-width: 650px) {
+        header {
+          flex-direction: column;
+          gap: 12px;
+        }
+
+        nav a {
+          margin: 6px;
+          font-size: 13px;
+        }
+
+        section {
+          padding: 60px 7%;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <div class="logo">Anirudh.</div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="tag">WELCOME TO MY PORTFOLIO</div>
+      <h1>Hi, I'm <span>Anirudh Sharma</span></h1>
+      <h2 style="color: white">BCA Student & Aspiring Developer</h2>
+      <p>
+        I am a second-year BCA student at Poornima University, passionate about
+        programming, software development and mobile application development.
+      </p>
+      <div>
+        <a href="#projects" class="btn">Explore My Work</a>
+        <a href="#contact" class="btn">Contact Me</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p class="about-text">
+        I am Anirudh Sharma, currently pursuing Bachelor of Computer
+        Applications (BCA) at Poornima University. I have foundational knowledge
+        of Python, Java, HTML, CSS and MongoDB. I enjoy learning new
+        technologies and exploring mobile application development. My goal is to
+        gain industry experience through an internship and grow as a software
+        developer.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>My Technical Skills</h2>
+      <div class="skills">
+        <span>Python</span>
+        <span>Java</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>MongoDB</span>
+        <span>Mobile Development</span>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>My Projects</h2>
+      <div class="card-container">
+        <div class="card">
+          <h3>Mobile Development</h3>
+          <p>
+            Exploring mobile application development, application design and
+            user-friendly interfaces.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Programming Practice</h3>
+          <p>
+            Developing programming knowledge through Python and Java practice
+            exercises.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="card">
+        <h3>Bachelor of Computer Applications</h3>
+        <p>Poornima University</p>
+        <p>2nd Year | Expected Graduation: 2028</p>
+      </div>
+    </section>
+
+    <section id="certifications">
+      <h2>Certifications</h2>
+      <div class="card">
+        <h3>MongoDB</h3>
+        <p>Database Technology</p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact Me</h2>
+      <p><strong>Name:</strong> Anirudh Sharma</p>
+      <p>
+        <strong>Email:</strong>
+        <a href="mailto:sanirudh569@gmail.com" style="color: #55d6ff">
+          sanirudh569@gmail.com
+        </a>
+      </p>
+      <p><strong>Phone:</strong> +91 8441866296</p>
+      <p><strong>Location:</strong> Jaipur, Rajasthan</p>
+      <a href="mailto:sanirudh569@gmail.com" class="btn"> Let's Connect </a>
+    </section>
+
+    <footer>© 2026 Anirudh Sharma | Personal Developer Portfolio</footer>
+  </body>
+</html>
